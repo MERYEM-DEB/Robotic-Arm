@@ -7,7 +7,6 @@ building, programming and controlling a 4-DOF robotic arm.
 ## Hardware
 - 5 MG996R servo motors
 - ESP8266 microcontroller
-- Servo expansion board
 - 3D-printed robotic arm structure
 - Arduino UNO for experimentation
 
