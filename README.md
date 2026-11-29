@@ -10,6 +10,9 @@ building, programming and controlling a 4-DOF robotic arm.
 - 3D-printed robotic arm structure
 - Arduino UNO for experimentation
 
+### Hardware Components
+![Robotic arm components](hardware_components.jpg)
+
 ## Project Objectives
 - [ ] Mechanical assembly
 - [ ] Electronics and wiring
